@@ -133,4 +133,4 @@ Finally the bottom plate can be screwed on and you are finished with your build 
 
 ![Build finished](https://raw.githubusercontent.com/crehmann/Buzzard/main/Pictures/build_guide_final.jpg?raw=true)
 
-See https://github.com/qmk/qmk_firmware/tree/feature/buzzard/keyboards/buzzard for the firmware.
+See https://github.com/qmk/qmk_firmware/tree/master/keyboards/buzzard for the firmware.
